@@ -1,0 +1,36 @@
+O CEP: 18950-602
+ o logradouro é: Rua Virgílio Maistro
+ complemento:  
+ bairro: Andorinhas 
+ a cidade: null
+ estado: São Paulo
+O CEP: null
+ o logradouro é: null
+ complemento: null 
+ bairro: null 
+ a cidade: null
+ estado: null
+O CEP: null
+ o logradouro é: null
+ complemento: null 
+ bairro: null 
+ a cidade: null
+ estado: null
+O CEP: 18950-602
+ o logradouro é: Rua Virgílio Maistro
+ complemento:  
+ bairro: Andorinhas 
+ a cidade: Ipaussu
+ estado: São Paulo
+O CEP: 18950-602
+ o logradouro é: Rua Virgílio Maistro
+ complemento:  
+ bairro: Andorinhas 
+ a cidade: Ipaussu
+ estado: São Paulo
+O CEP: null
+ o logradouro é: null
+ complemento: null 
+ bairro: null 
+ a cidade: null
+ estado: null
