@@ -11,7 +11,8 @@ public class Endereco {
     private int numero;
 
 
-    public Endereco (String cep, String logradouro, String complemento, String bairro
+    public Endereco (String cep, String logradouro, String complemento,
+                     String bairro
             , String localidade, String estado, int numero) {
         this.cep = cep;
         this.logradouro = logradouro;
